@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task-3</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .menubar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: white;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+      z-index: 10; 
+      font-size: 20px;
+    }
+    .bar {
+      display: flex;
+      gap: 30px;
+    }
+    .content {
+      margin-top: 100px; 
+      text-align: center;
+      position: relative;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    .heading{
+        position: absolute;
+        bottom: 10px;
+        padding: 10px;
+        letter-spacing: 10px;
+        font-size: 40px;
+        
+    }
+    .content2{
+        display: flex; 
+        padding: 70px;
+    }
+    .con2{
+        padding-left: 20px;
+        max-width: 600px;
+    }
+    .content3{
+      display: flex;
+      flex-direction: row-reverse;
+      gap:20px;
+      padding: 100px;
+    }
+    .con3{
+            font-size: 20px;
+            letter-spacing: 2px;
+            word-spacing: 5pz;
+            padding-right: 200px;
+            text-transform: capitalize;
+            margin-top: 30px;
+    }
+    .footer{
+            background-color:whitesmoke;
+            padding: 30px;
+            border: 10px 10px;
+            margin: 0; 
+            text-align: center;
+        }
+  </style>
+</head>
+<body>
+  <div class="menubar">
+    <a href="#Gourmet au Catering" style="text-decoration: none;">Gourmet au Catering</a>
+    <div class="bar">
+      <a href="#About Catering" style="text-decoration: none;">About</a>
+      <a href="#Our Menu" style="text-decoration: none;">Menu</a>
+      <a href="#Contact" style="text-decoration: none;">Contact</a>
+    </div>
+  </div>
+  <section class="content">
+    <img src="https://www.w3schools.com/w3images/hamburger.jpg" id="Gourmet au Catering" />
+    <h1 class="heading">Le Catering</h1>
+  </section>
+  <section>
+    <div  class="content2">
+        <img src="https://www.w3schools.com/w3images/tablesetting2.jpg" width="500">
+        <div class="con2">
+        <h1 style="font-size: 36px; word-spacing: 10px;letter-spacing: 5px;padding-left: 100px;">About Catering</h1>
+        <p id="About Catering"></p>
+        <h3 style="letter-spacing: 4px; margin-bottom: 20px;padding-left: 100px;">Tradition since 1889</h3>
+        <p style="font-size: 18px; line-height: 1.8; padding-left: 100px;">The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.We only use seasonal ingredients.</p><br>
+        <p style="color: gray; font-size: 16px; line-height: 1.8; padding-left: 100px;">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod temporincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+    </div>
+  </section>
+  <section>
+    <div class="content3">
+      <img src="https://www.w3schools.com/w3images/tablesetting.jpg">
+      <div class="con3">
+        <h1>Our Menu</h1>
+        <h3 style="margin-top: 30px;">Bread Basket</h3>
+        <p style="margin-top: 30px; color: gray;">Assortment of fresh baked fruit breads and muffins 5.50</p>
+        <h3 style="margin-top: 30px;">Honey Almond Granola with Fruits</h3>
+        <p style="margin-top: 30px; color: gray;">Natural cereal of honey toasted oats, raisins, almonds and dates 7.00</p>
+        <h3 style="margin-top: 30px;">Belgian Waffle</h3>
+        <p style="margin-top: 30px;color: gray;">Vanilla flavored batter with malted flour 7.50</p>
+        <h3 style="margin-top: 30px;">Scrambled eggs</h3>
+        <p style="margin-top: 30px;color: gray;">Scrambled eggs, roasted red pepper and garlic, with green onions 7.50</p>
+        <h3 style="margin-top: 30px;">Blueberry Pancakes</h3>
+        <p style="margin-top: 30px;color: gray;">With syrup, butter and lots of berries 8.50</p>
+      </div>
+    </div>
+  </section>
+<section style="padding: 70px;">
+    <h1 style="margin-bottom: 30px;">Contact</h1>
+    <p id="Contact"></p>
+    <div style="margin-bottom: 30px;">
+        <p>We offer full-service catering for any event, large or small. We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to contact us.</p> 
+   </div>
+   <div style="margin-bottom: 30px;">
+        <h1>Catering Service, 42nd Living St, 43043 New York, NY</h1>
+   </div>
+   <div>
+    <p style="margin-bottom: 30px;">You can also contact us by phone 00553123-2323 or email catering@catering.com, or you can send us a message here:</p>
+    <form>
+    <!-- <label>Name:</label><br> -->
+    <input type="text" placeholder="Name" style="width: 100%; border: none; border-bottom: 1px solid #000; margin-bottom: 25px; padding: 8px;"><br>
+    <!-- <label>How many people:</label><br> -->
+    <input type="number" placeholder="How many people" style="width: 100%; border: none; border-bottom: 1px solid #000; margin-bottom: 25px; padding: 8px;"><br>
+    <!-- <label>Date:</label><br> -->
+    <input type="date" style="width: 100%; border: none; border-bottom: 1px solid #000; margin-bottom: 25px; padding: 8px;"><br>
+    <!-- <label>Message/Special Requirements:</label><br> -->
+    <input type="text" placeholder="your message/Special Requirements" style="width: 100%; border: none; border-bottom: 1px solid #000; margin-bottom: 25px; padding: 8px;"><br>
+    <button type="submit" style="padding: 10px 20px;">
+      SEND MESSAGE
+    </button>
+    </form>
+    </div>
+</section>
+ <section>
+        <div class="footer">
+            <footer>Powered by <a href="https://www.w3schools.com/w3css/w3css_templates.asp">w3.css</a></footer>
+        </div>
+</section> 
+</body>
+</html>
